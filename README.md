@@ -69,9 +69,9 @@ Outside of coding, I'm also a singer :)
       <sub>Rust · Ratatui · Serial</sub>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/mavenried/mcman">mcman</a></h3>
-      <p>A TUI console for Minecraft servers, with colored logs, command completion, and command history.</p>
-      <sub>Rust · Ratatui</sub>
+      <h3><a href="https://github.com/nacreoss/tactileOs">tactileOS</a></h3>
+      <p>Firmware for the esp32 built atop esp-idf and freeRTOS. Implements BLE and WiFi with support for HTTP(S) and MQTT protocols.</p>
+      <sub>C · Embedded</sub>
     </td>
   </tr>
   <tr>
